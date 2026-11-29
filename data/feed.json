@@ -1,6 +1,48 @@
 {
- "updated": "2026-11-29T13:53:24.480Z",
+ "updated": "2026-11-29T14:03:41.207Z",
  "items": [
+  {
+   "id": "5128e38a9dd7",
+   "kind": "headline",
+   "title": "83 מיליארד שקל: צבר ההזמנות של רפאל בשיא",
+   "source": "ynet כלכלה",
+   "url": "https://www.ynet.co.il/economy/article/bkqqyit1ml",
+   "topic": "defense",
+   "published": "2026-11-29T14:00:33.000Z",
+   "summary": "אחוז הזמנות הייצוא זינק ברבעון השלישי בעקבות עסקת הענק עם ממשלת יוון בסך 1.8 מיליארד אירו. הרווח הנקי ל-9 החודשים הראשונים של 2026 עומד על כמיליארד שקל. עם זאת, החוב של משרד הביטחון לרפאל, המסתכם ב-8 מיליארד שקל, עדיין לא שולם, ולא הגיעו להסכם בגינו. מנכ\"ל החברה, יואב תורגמן: \"ככל שיקדימו להכריע…",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/10/08/SyxM00lVpge/SyxM00lVpge_0_450_945_532_0_medium.jpg",
+   "score": 3,
+   "alsoIn": [],
+   "important": true
+  },
+  {
+   "id": "5c3a05eded7a",
+   "kind": "headline",
+   "title": "מנכ\"ל רפאל תוקף את המדינה: עוזרים לאלביט, אותנו משאירים מאחור",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001565381#utm_source=RSS",
+   "topic": "defense",
+   "published": "2026-11-29T14:00:00.000Z",
+   "summary": "רפאל שוברת הגיעה לצבר הזמנות של יותר מ־80 מיליארד שקל ורווח של מעל מיליארד שקל מתחילת השנה • המנכ\"ל יואב תורג'מן מבקר בחריפות את המדינה על חוב של כ־8 מיליארד שקל • \"בהיבט הדוחות, אין ספק שרפאל במצב בשלות גבוה להנפקה\", מציין תורג'מן",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1776246970/direct/%D7%AA%D7%A9%D7%95%D7%A8%D7%94_%D7%9E%D7%95%D7%9B%D7%9F_zlohk4_e0a369.jpg",
+   "score": 2,
+   "alsoIn": [],
+   "important": false
+  },
+  {
+   "id": "5ed1414606cc",
+   "kind": "headline",
+   "title": "ממשיך להתרסק: הריאל האיראני בשפל היסטורי",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001565384#utm_source=RSS",
+   "topic": "econ",
+   "published": "2026-11-29T13:57:00.000Z",
+   "summary": "הריאל האיראני צנח לשפל היסטורי של 3.04 מיליון לדולר, על רקע הסנקציות האמריקאיות, ירידה בהכנסות מנפט וקושי בהשגת מטבע חוץ • המשבר מחריף עם אינפלציה של 88.7%, זינוק במחירי הדיור והגבלות על פעילות בשוק המטבעות הקריפטוגרפיים",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1769957547/direct/AP705083092890_pjoogw.jpg",
+   "score": 2,
+   "alsoIn": [],
+   "important": false
+  },
   {
    "id": "1910df52632c",
    "kind": "headline",
@@ -4437,6 +4479,20 @@
    "important": false
   },
   {
+   "id": "6a4165dd3447",
+   "kind": "headline",
+   "title": "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html",
+   "topic": "knesset",
+   "published": "2026-11-26T21:23:06.000Z",
+   "summary": "Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country. He denies all wrongdoing.",
+   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-Israel-Courts-vkbc/25int-Israel-Courts-vkbc-mediumSquareAt3X.jpg",
+   "score": 2,
+   "alsoIn": [],
+   "important": false
+  },
+  {
    "id": "4edb68a45cdc",
    "kind": "headline",
    "title": "הצבע הירוק חזר לבורסה: יום המסחר החזק ביותר במדד ת\"א 90 מאז הקורונה",
@@ -5558,64 +5614,6 @@
    "image": "",
    "score": 0,
    "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "1620cf55eddc",
-   "kind": "headline",
-   "title": "הדולר החזק מייקר את המס בקרן שקלית על ה-S&P 500, אבל לא בקרן דולרית על המדד",
-   "source": "ביזפורטל",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YajJvd2JqYUY1N1JPLXBKX0hSUGUyRU9MYUtkRWVGMTNqdEZsTm1uMnZoZWpLcjA4Z1VXazhYUk5pT1ZuTGk3Y2sxZEItdjg1SjFCM254bHJrWktkZEZFaUVwZXdVMEItUmgyc204OXgxNWlBN2dHUGtR?oc=5",
-   "topic": "econ",
-   "published": "2026-11-26T05:30:00.000Z",
-   "summary": "",
-   "image": "",
-   "score": 0,
-   "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "ea2ecef621cc",
-   "kind": "headline",
-   "title": "מצב השווקים: הריבאונד בוול סטריט מקפיץ את בורסות אסיה",
-   "source": "גלובס",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001565054#utm_source=RSS",
-   "topic": "econ",
-   "published": "2026-11-26T05:27:00.000Z",
-   "summary": "גלובס מגיש עדכון ראשון לגבי מצב השווקים מסביב לעולם • והבוקר: אחרי ההתאוששות המדהימה בוול סטריט, מניות הטכנולוגיה מובילות את הבורסות בטוקיו ובסיאול לעליות חדות • הבנק המרכזי בדרום קוריאה העלה את הריבית לשיא של שנתיים • מחירי הזהב והביטקוין מטפסים, מחירי הנפט ממשיכים לעלות הבוקר • לא יתקיים היום…",
-   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1658985943/direct/shutterstock_1599366514_etqc85.jpg",
-   "score": 3,
-   "alsoIn": [],
-   "important": true
-  },
-  {
-   "id": "80611afa65d5",
-   "kind": "headline",
-   "title": "\"אחד מרגעי השפל של הכנסת\": ביטול חוק התקשורת אושר בקריאה ראשונה",
-   "source": "מקור ראשון",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vUmczYy0tMTlnY3hQazBYRFRvdC14TEtSU1ZYUnVfdVJoZ1NqWW44UVFEOEpFT2hfNGtRamJhUWtxUjBkbGFrVmItYUVUOXMwYXdJRFRrSEZsUkpXdUdqQWYtdmZRelppMUE?oc=5",
-   "topic": "laws",
-   "published": "2026-11-26T05:25:47.000Z",
-   "summary": "",
-   "image": "",
-   "score": 1,
-   "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "55082ce18b9f",
-   "kind": "headline",
-   "title": "בלי ממשלה יציבה ותקציב: התחלות הבנייה עלולות לצנוח ב-22% בשנה הבאה",
-   "source": "ynet כלכלה",
-   "url": "https://www.ynet.co.il/economy/article/yokra14969323",
-   "topic": "research",
-   "published": "2026-11-26T05:22:16.000Z",
-   "summary": "מחקר חדש של התאחדות הקבלנים מציג תחזית פסימית: בתרחיש של חוסר יציבות ואי ודאות - בשנת 2027 תחל בנייתן של 56 אלף דירות בלבד. זה פחות מבשנת 2020, ורחוק מאוד מהשיא של 80.6 אלף דירות שהחלה בנייתן ב-2025. נשיא ההתאחדות, רוני בריק, תוקף את בנק ישראל: \"הציבור ישלם את המחיר\"",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/01/glbc720ui/glbc720ui_0_71_3000_1689_0_cid_25_medium.jpg",
-   "score": 1,
-   "alsoIn": [
-    "YNET"
-   ],
    "important": false
   }
  ]
