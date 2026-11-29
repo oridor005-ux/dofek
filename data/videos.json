@@ -4558,8 +4558,11 @@
    "caption": "להעביר את חוק הנאשם ביום שהתיקים מתנפצים בבית המשפט - כמו לחוקק ב-8.1...",
    "posted": "1795632764",
    "found": "2026-11-28T14:21:53Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7712183972888988949.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7712183972888988949.txt",
+   "insightIds": [
+    "ins-2026-11-29-sg01"
+   ]
   },
   {
    "id": "7712170076773862676",
@@ -4569,7 +4572,7 @@
    "caption": "אני מקווה שיהיה פסק דין במשפט נתניהו",
    "posted": "1795629528",
    "found": "2026-11-28T14:22:29Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7712170076773862676.txt"
   },
   {
@@ -4580,8 +4583,11 @@
    "caption": "מי ישלם את המחיר על התיק הפיקטיבי נגד נתניהו",
    "posted": "1795605094",
    "found": "2026-11-28T14:23:19Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7712065123153759508.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7712065123153759508.txt",
+   "insightIds": [
+    "ins-2026-11-26-mg01"
+   ]
   },
   {
    "id": "7712526439517539604",
@@ -4591,7 +4597,7 @@
    "caption": "תיסלם או בנזין? עפרה חזה או ירדנה ארזי? נורית גלרון או יהודית רביץ? 👇...",
    "posted": "1795712498",
    "found": "2026-11-28T14:23:43Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7712526439517539604.txt"
   },
   {
@@ -4602,7 +4608,7 @@
    "caption": "\"לחזק את האנשים השקופים, שהכלכלה הגדולה פחות רואה אותם\" 👇 \"יש בזה מסר...",
    "posted": "1795710629",
    "found": "2026-11-28T14:25:14Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7712518384470248710.txt"
   },
   {
@@ -4613,7 +4619,7 @@
    "caption": "\"איך אתה יכול להגיד שהממשלה צבועה כשאתה צבוע?\" 👇 ח\"כ טליק גואילי מספר...",
    "posted": "1795708792",
    "found": "2026-11-28T14:26:57Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7712510517658553621.txt"
   },
   {
@@ -4644,7 +4650,7 @@
    "caption": "\"חלק נאבד לי בגוף\": אחותו של עילי הי\"ד על הלוחם האמיץ שנפל",
    "posted": "1795772184",
    "found": "2026-11-28T14:28:37Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7712782738880761096.txt"
   },
   {
@@ -4655,7 +4661,7 @@
    "caption": "במשך ארבע עד חמש שעות בכל יום שישי, אלמוג מפסל בחול בחוף הדרומי בהרצל...",
    "posted": "1795870347",
    "found": "2026-11-28T14:29:01Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713204381063122197.txt"
   }
  ],
