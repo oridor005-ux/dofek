@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-29T14:03:41.207Z",
+ "updated": "2026-11-29T14:05:33.643Z",
  "items": [
+  {
+   "id": "0066a5f083fa",
+   "kind": "headline",
+   "title": "את החשבון הזה נשלם בפנסיה",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001565387#utm_source=RSS",
+   "topic": "econ",
+   "published": "2026-11-29T14:02:00.000Z",
+   "summary": "מי שמבקש לבטל את הטבות המס על החיסכון הפנסיוני חייב להסביר לציבור כמה כסף יישאר לו ביום הפרישה • הגדלת הכנסות המדינה אינה בהכרח בשורה לחוסכים • דעה",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1783425418/direct/shutterstock_2217269361_wf5opg.jpg",
+   "score": 0,
+   "alsoIn": [],
+   "important": false
+  },
   {
    "id": "5128e38a9dd7",
    "kind": "headline",
@@ -5598,20 +5612,6 @@
    "published": "2026-11-26T05:38:00.000Z",
    "summary": "South Korea’s central bank signaled further tightening as inflation remained well above target.",
    "image": "https://images.wsj.net/im-65479814",
-   "score": 0,
-   "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "459e74785e41",
-   "kind": "headline",
-   "title": "הדולר החזק מייקר את המס בקרן שקלית, אבל לא במניה שנקנתה בדולרים",
-   "source": "ביזפורטל",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YajJvd2JqYUY1N1JPLXBKX0hSUGUyRU9MYUtkRWVGMTNqdEZsTm1uMnZoZWpLcjA4Z1VXazhYUk5pT1ZuTGk3Y2sxZEItdjg1SjFCM254bHJrWktkZEZFaUVwZXdVMEItUmgyc204OXgxNWlBN2dHUGtR?oc=5",
-   "topic": "econ",
-   "published": "2026-11-26T05:30:00.000Z",
-   "summary": "",
-   "image": "",
    "score": 0,
    "alsoIn": [],
    "important": false

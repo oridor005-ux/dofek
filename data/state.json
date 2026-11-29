@@ -865,7 +865,7 @@
   "5128e38a9dd7"
  ],
  "pending": [],
- "lastRun": "2026-11-29T14:03:41.207Z",
+ "lastRun": "2026-11-29T14:05:33.643Z",
  "ownerKeySet": true,
  "ntfyTokenSet": true,
  "testPush": {
@@ -892,7 +892,7 @@
    },
    "at": "2026-11-29T13:53:24.480Z"
   },
-  "lastNewItemAt": "2026-11-29T14:03:41.207Z",
+  "lastNewItemAt": "2026-11-29T14:05:33.643Z",
   "lastPushOkAt": "2026-11-29T14:03:41.207Z",
   "googleOkAt": "2026-11-29T13:53:24.480Z"
  },
