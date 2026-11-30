@@ -862,10 +862,17 @@
   "e8410a0c971a",
   "de50817a56a6",
   "9758a6d06723",
-  "5128e38a9dd7"
+  "5128e38a9dd7",
+  "ins-2026-11-30-gz01",
+  "ins-2026-11-30-ym02",
+  "6fc9711e058f",
+  "6c02971ba4e1",
+  "72f8bc103c3a",
+  "d12e5d5a41fb",
+  "e170c028017e"
  ],
  "pending": [],
- "lastRun": "2026-11-29T14:05:33.643Z",
+ "lastRun": "2026-11-30T08:02:11.133Z",
  "ownerKeySet": true,
  "ntfyTokenSet": true,
  "testPush": {
@@ -878,24 +885,28 @@
  },
  "health": {
   "sources": {
-   "ok": 65,
-   "fail": 3,
+   "ok": 10,
+   "fail": 58,
    "light": false,
    "direct": 13,
    "directFail": 3,
    "google": 55,
-   "googleFail": 0,
+   "googleFail": 55,
    "errors": {
     "direct": {
      "HTTP 403": 3
+    },
+    "google": {
+     "HTTP 429": 1,
+     "skipped (google blocked)": 54
     }
    },
-   "at": "2026-11-29T13:53:24.480Z"
+   "at": "2026-11-30T08:02:11.133Z"
   },
-  "lastNewItemAt": "2026-11-29T14:05:33.643Z",
-  "lastPushOkAt": "2026-11-29T14:03:41.207Z",
+  "lastNewItemAt": "2026-11-30T08:02:11.133Z",
+  "lastPushOkAt": "2026-11-30T08:02:11.133Z",
   "googleOkAt": "2026-11-29T13:53:24.480Z"
  },
- "lastFullAt": "2026-11-29T13:53:24.480Z",
+ "lastFullAt": "2026-11-30T08:02:11.133Z",
  "webPushSubscribers": 2
 }

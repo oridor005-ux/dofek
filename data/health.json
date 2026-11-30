@@ -1,5 +1,11 @@
 {
- "open": {},
+ "open": {
+  "google": {
+   "text": "חיפושי Google News נכשלים כבר 18 שעות (כנראה חסימה זמנית).",
+   "since": "2026-11-30T08:02:19.960Z",
+   "lastSent": "2026-11-30T08:02:19.960Z"
+  }
+ },
  "channelsSeen": [
   "ask__dani",
   "naftalibennett_official",
