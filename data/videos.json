@@ -1,121 +1,6 @@
 {
  "items": [
   {
-   "id": "7698749484087528722",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7698749484087528722",
-   "caption": "החברים של נפתלי #פוליטיקה #בחירות #ביחד #עושיםסדר ",
-   "posted": "1792504809",
-   "found": "2026-10-21T05:54:28Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698749484087528722.txt"
-  },
-  {
-   "id": "7698707324407450898",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7698707324407450898",
-   "caption": "רשימת ה\"סרבנים\" המלאה 🏓😉 #פינגפונג #פוליטיקה ",
-   "posted": "1792494987",
-   "found": "2026-10-21T05:54:52Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698707324407450898.txt"
-  },
-  {
-   "id": "7698804411715439892",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7698804411715439892",
-   "caption": "בפרלמנט של חיילים משוחררים שאלו אותי - בשביל מה נלחמנו? #ישראל #פוליט...",
-   "posted": "1792517596",
-   "found": "2026-10-21T05:57:07Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7698804411715439892.txt",
-   "insightIds": [
-    "ins-2026-10-22-bn03"
-   ]
-  },
-  {
-   "id": "7698637883824999701",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7698637883824999701",
-   "caption": "ישי כהן שאל אותי איך אני מעז להגיד שלאריה דרעי אין אלוהים>> #ישראל #פ...",
-   "posted": "1792478821",
-   "found": "2026-10-21T05:58:07Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698637883824999701.txt"
-  },
-  {
-   "id": "7698757100704501013",
-   "channel": "idaneretz",
-   "name": "idaneretz",
-   "url": "https://www.tiktok.com/@idaneretz/video/7698757100704501013",
-   "caption": "הגרעון הנוסף של ישראל שלא שמעתם עליו - חוב של 17 מיליארד שקל לחברות ה...",
-   "posted": "1792506574",
-   "found": "2026-10-21T05:59:08Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7698757100704501013.txt",
-   "insightIds": [
-    "ins-2026-10-23-b0b8"
-   ]
-  },
-  {
-   "id": "7698684254158359815",
-   "channel": "roee.lotem",
-   "name": "roee.lotem",
-   "url": "https://www.tiktok.com/@roee.lotem/video/7698684254158359815",
-   "caption": "ישי ניסה לחרטט אותנו שלא משנה איזה ממשלה תהיה - להט\"בים יידפקו ולא יק...",
-   "posted": "1792489618",
-   "found": "2026-10-21T06:00:12Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698684254158359815.txt"
-  },
-  {
-   "id": "7698820996119137557",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7698820996119137557",
-   "caption": "איך ייראה העתיד של מערכת החינוך בישראל? 🎓 אתמול התקיים כנס שעסק בעתיד...",
-   "posted": "1792521453",
-   "found": "2026-10-21T06:00:36Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698820996119137557.txt"
-  },
-  {
-   "id": "7698804102117068052",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7698804102117068052",
-   "caption": "כולם מדברים על איראן, על ביטחון ועל המלחמה. אבל רגע, מה עם הילדים שלנ...",
-   "posted": "1792517522",
-   "found": "2026-10-21T06:00:47Z",
-   "status": "no-speech"
-  },
-  {
-   "id": "7698792186724289813",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7698792186724289813",
-   "caption": "סולם הבחירות של 100שטח ! פרק 5! 🗳️🪜 60 שניות על השעון והחקירה מתחילה....",
-   "posted": "1792514747",
-   "found": "2026-10-21T06:01:46Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698792186724289813.txt"
-  },
-  {
-   "id": "7698811329422920981",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7698811329422920981",
-   "caption": "הילה רפאל, למי את מצביעה בבחירות הקרובות? ",
-   "posted": "1792519207",
-   "found": "2026-10-21T06:02:23Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7698811329422920981.txt"
-  },
-  {
    "id": "7699092614267571463",
    "channel": "ask__dani",
    "name": "ask__dani",
@@ -4653,10 +4538,117 @@
    "insightIds": [
     "ins-2026-11-30-ym02"
    ]
+  },
+  {
+   "id": "7713949752999644423",
+   "channel": "ask__dani",
+   "name": "ask__dani",
+   "url": "https://www.tiktok.com/@ask__dani/video/7713949752999644423",
+   "caption": "לראות עד הסוף וזה😎 #פוליטיקה #אחדות  #חרדים ",
+   "posted": "1796043893",
+   "found": "2026-11-30T17:09:19Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7713949752999644423.txt"
+  },
+  {
+   "id": "7713852955127991558",
+   "channel": "guyzo",
+   "name": "guyzo",
+   "url": "https://www.tiktok.com/@guyzo/video/7713852955127991558",
+   "caption": "אחדות נתניהו-אייזנקוט?? הארכיון צועק: לא יכול להיות #מהצדהשניעםגיאזהר...",
+   "posted": "1796021355",
+   "found": "2026-11-30T17:09:35Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7713852955127991558.txt"
+  },
+  {
+   "id": "7714005322918087954",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7714005322918087954",
+   "caption": "״לא נפקיר את החיילים״: נפתלי בנט מעדכן בהתקדמות המגעים להרכבת הממשלה ...",
+   "posted": "1796056832",
+   "found": "2026-11-30T17:09:55Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714005322918087954.txt"
+  },
+  {
+   "id": "7713986920422051079",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7713986920422051079",
+   "caption": "מחדל אבטחה חמור בגן ילדים בתל אביב: אלמונית שהתחזתה לסייעת בצהרון הצל...",
+   "posted": "1796052548",
+   "found": "2026-11-30T17:10:05Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7713957494481095954",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7713957494481095954",
+   "caption": "אירוע קשה באלעד: תינוק כבן חודשיים וחצי איבד את הכרתו אצל מטפלת – ומצ...",
+   "posted": "1796045694",
+   "found": "2026-11-30T17:10:11Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7713988077869468929",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7713988077869468929",
+   "caption": "חייזרים בנו את הקבר של גוליית ברמת הגולן? ",
+   "posted": "1796052813",
+   "found": "2026-11-30T17:10:48Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7713988077869468929.txt"
+  },
+  {
+   "id": "7714012703391567111",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7714012703391567111",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו 💙‎⁩",
+   "posted": "1796058549",
+   "found": "2026-11-30T17:11:03Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714012703391567111.txt"
+  },
+  {
+   "id": "7714010406649564424",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7714010406649564424",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו 💙‎⁩",
+   "posted": "1796058016",
+   "found": "2026-11-30T17:11:09Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7713996202924084498",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7713996202924084498",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו 💙‎⁩",
+   "posted": "1796054709",
+   "found": "2026-11-30T17:11:56Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7713996202924084498.txt"
+  },
+  {
+   "id": "7713909112941202695",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7713909112941202695",
+   "caption": "גוש ההונאה הכי גדולה שהיה כאן בעשורים האחרונים, לא גוש שינוי ",
+   "posted": "1796034433",
+   "found": "2026-11-30T17:12:21Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7713909112941202695.txt"
   }
  ],
  "health": {
-  "at": "2026-11-29T14:34:02Z",
+  "at": "2026-11-30T17:12:39Z",
   "channelsOk": 22,
   "channelsFail": 1,
   "transcribed": 10
