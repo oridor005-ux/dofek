@@ -4547,7 +4547,7 @@
    "caption": "תיעוד נדיר מאחורי הקלעים #פוליטיקה #אחדות ",
    "posted": "1795961551",
    "found": "2026-11-29T14:26:27Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713596102301256967.txt"
   },
   {
@@ -4558,8 +4558,11 @@
    "caption": "חודש אחרי הבחירות, חרדים שוב חוסמים כבישים. איך הגיבו בגוש השינוי? רמ...",
    "posted": "1795893071",
    "found": "2026-11-29T14:27:36Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7713301977534418196.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7713301977534418196.txt",
+   "insightIds": [
+    "ins-2026-11-30-gz01"
+   ]
   },
   {
    "id": "7713582986104491285",
@@ -4569,7 +4572,7 @@
    "caption": "אירוע חמור ברמלה: חמישה פעוטות כבני שלוש יצאו הבוקר משטח מעון “סיפורי...",
    "posted": "1795958502",
    "found": "2026-11-29T14:28:02Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713582986104491285.txt"
   },
   {
@@ -4590,7 +4593,7 @@
    "caption": "מייסד מותג בגדי הספורט האהוב לולולמון, צ׳יפ וילסון, מעורר סערה בעקבות...",
    "posted": "1795949873",
    "found": "2026-11-29T14:28:41Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713545920021040404.txt"
   },
   {
@@ -4601,7 +4604,7 @@
    "caption": "השיטה שעזרה לי לצאת מהמינוס הפכה לאפליקציה! תכירו את שבע 💛",
    "posted": "1795885877",
    "found": "2026-11-29T14:30:10Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713271059843140871.txt"
   },
   {
@@ -4612,7 +4615,7 @@
    "caption": "#פוריו #בשבילך #ימין #שמאל",
    "posted": "1795962244",
    "found": "2026-11-29T14:30:50Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713599068869594376.txt"
   },
   {
@@ -4623,7 +4626,7 @@
    "caption": "דיי להצדיק אותם על כל דבררררר",
    "posted": "1795946729",
    "found": "2026-11-29T14:31:27Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713532404132171016.txt"
   },
   {
@@ -4634,7 +4637,7 @@
    "caption": "#פוריו #בשבילך #ימין #שמאל",
    "posted": "1795943717",
    "found": "2026-11-29T14:32:02Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7713519466058960135.txt"
   },
   {
@@ -4645,8 +4648,11 @@
    "caption": "בושה וחרפה ! ",
    "posted": "1795942523",
    "found": "2026-11-29T14:33:43Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7713514325620641032.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7713514325620641032.txt",
+   "insightIds": [
+    "ins-2026-11-30-ym02"
+   ]
   }
  ],
  "health": {
