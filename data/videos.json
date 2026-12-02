@@ -1,129 +1,6 @@
 {
  "items": [
   {
-   "id": "7699092614267571463",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7699092614267571463",
-   "caption": "מה כבר ביקשתי...קצת נורמליות #בחירות #גיוס #פוליטיקה ",
-   "posted": "1792584695",
-   "found": "2026-10-22T05:53:13Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699092614267571463.txt",
-   "insightIds": [
-    "ins-2026-10-23-9bd2"
-   ]
-  },
-  {
-   "id": "7699188144830352658",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7699188144830352658",
-   "caption": "מתנת היום הולדת שלי אליך - שיהיה פה טוב יותר🗳️❤️",
-   "posted": "1792606939",
-   "found": "2026-10-22T05:53:36Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699188144830352658.txt",
-   "note": "הטענות על החרדים נבדקו כבר בניתוח ins-2026-10-21-bn02"
-  },
-  {
-   "id": "7699055176463715605",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7699055176463715605",
-   "caption": "היום החיילים והחיילות מצביעים רק בנט🇮🇱 #ישראל #צהל #בחירות ",
-   "posted": "1792575978",
-   "found": "2026-10-22T05:53:52Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699055176463715605.txt"
-  },
-  {
-   "id": "7699167859179588870",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7699167859179588870",
-   "caption": "סולם הבחירות של 100שטח ! פרק 6! 🗳️🪜 60 שניות על השעון והחקירה מתחילה....",
-   "posted": "1792602217",
-   "found": "2026-10-22T05:54:24Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699167859179588870.txt"
-  },
-  {
-   "id": "7699108157020491028",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7699108157020491028",
-   "caption": "אם שכחה את בנה ברכב בזמן שיצאה ברכבת לעבודה בתל אביב. בזכות שיחת טלפו...",
-   "posted": "1792588312",
-   "found": "2026-10-22T05:55:02Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699108157020491028.txt"
-  },
-  {
-   "id": "7699093012869156148",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7699093012869156148",
-   "caption": "דרמה בסעודיה: הרשויות בממלכה הוציאו להורג שני אזרחים מבנגלדש (נאזרול ...",
-   "posted": "1792584786",
-   "found": "2026-10-22T05:55:11Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699093012869156148.txt"
-  },
-  {
-   "id": "7699123366090771719",
-   "channel": "lusil_blek",
-   "name": "lusil_blek",
-   "url": "https://www.tiktok.com/@lusil_blek/video/7699123366090771719",
-   "caption": "⁨\tפרק אחד עשר: מפלגת ש״ס בראשות אריה דרעי. האם אתם מצביעים למפלגת ש״ס?⁩",
-   "posted": "1792591855",
-   "found": "2026-10-22T05:56:30Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699123366090771719.txt",
-   "insightIds": [
-    "ins-2026-10-23-33a7"
-   ]
-  },
-  {
-   "id": "7699208493970279701",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7699208493970279701",
-   "caption": "⁨\t⁨\t6 ימים לבחירות ויש אנשים שלא יודעים שלקהילת הלהט\"ב אין זכויות שוו...",
-   "posted": "1792611680",
-   "found": "2026-10-22T05:57:13Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699208493970279701.txt",
-   "insightIds": [
-    "ins-2026-10-24-ml02"
-   ]
-  },
-  {
-   "id": "7699122448960163078",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7699122448960163078",
-   "caption": "כל מה שקיצצו השבוע מתקציב המדינה 💰 #מתחתלרדאר #בחירות2026 #כסף #כספים...",
-   "posted": "1792591640",
-   "found": "2026-10-22T05:57:47Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699122448960163078.txt",
-   "insightIds": [
-    "ins-2026-10-23-ea2f"
-   ]
-  },
-  {
-   "id": "7699102891658775829",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7699102891658775829",
-   "caption": "#בחירות2026 #מתחתלרדאר #זליכה #להצביע #יוקרהמחיה ",
-   "posted": "1792587086",
-   "found": "2026-10-22T05:57:58Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699102891658775829.txt"
-  },
-  {
    "id": "7699513375126031634",
    "channel": "ask__dani",
    "name": "ask__dani",
@@ -4651,10 +4528,117 @@
    "found": "2026-11-30T17:12:21Z",
    "status": "no-claims",
    "transcript": "data/transcripts/tt-7713909112941202695.txt"
+  },
+  {
+   "id": "7714391213394365703",
+   "channel": "ask__dani",
+   "name": "ask__dani",
+   "url": "https://www.tiktok.com/@ask__dani/video/7714391213394365703",
+   "caption": "ממשלה חדשה? #עושיםסדר #פוליטיקה ",
+   "posted": "1796146679",
+   "found": "2026-12-02T00:02:00Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714391213394365703.txt"
+  },
+  {
+   "id": "7714410040093969716",
+   "channel": "guyzo",
+   "name": "guyzo",
+   "url": "https://www.tiktok.com/@guyzo/video/7714410040093969716",
+   "caption": "השר כ״ץ בחר שלא להגיב. אנחנו נמשיך לחכות בסבלנות. בתקווה שלא ניחנק. #...",
+   "posted": "1796151064",
+   "found": "2026-12-02T00:03:19Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714410040093969716.txt"
+  },
+  {
+   "id": "7714359854378405141",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7714359854378405141",
+   "caption": "פעם היינו צריכים למדוד 100 מטר מהבית, לתת כיף עם המרפק ולהציג אישור כ...",
+   "posted": "1796139377",
+   "found": "2026-12-02T00:03:34Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7714330268999617800",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7714330268999617800",
+   "caption": "בדרך להרכבת הקואליציה: ח״כ גדי איזנקוט מודיע כי הושגו סיכומים על ההסכ...",
+   "posted": "1796132486",
+   "found": "2026-12-02T00:03:57Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7714311604103335186",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7714311604103335186",
+   "caption": "​״הגיע הזמן שהמדינה תיקח אחריות על הפעוטות שלנו״: ח״כ מירב כהן (ביחד)...",
+   "posted": "1796128142",
+   "found": "2026-12-02T00:04:09Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7714461372574190866",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7714461372574190866",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 💙",
+   "posted": "1796163018",
+   "found": "2026-12-02T00:04:38Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714461372574190866.txt"
+  },
+  {
+   "id": "7714460067524873479",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7714460067524873479",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 💙",
+   "posted": "1796162711",
+   "found": "2026-12-02T00:05:02Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714460067524873479.txt"
+  },
+  {
+   "id": "7714458023162400008",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7714458023162400008",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 💙",
+   "posted": "1796162239",
+   "found": "2026-12-02T00:05:25Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714458023162400008.txt"
+  },
+  {
+   "id": "7714453426502995218",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7714453426502995218",
+   "caption": "קחו כלל, מי שבכלל צריך לשאול אותו אם חמאס ארגון טרור - הוא תומך טרור ",
+   "posted": "1796161164",
+   "found": "2026-12-02T00:06:01Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714453426502995218.txt"
+  },
+  {
+   "id": "7714391757718392082",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7714391757718392082",
+   "caption": "נחמד😉",
+   "posted": "1796146805",
+   "found": "2026-12-02T00:06:37Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7714391757718392082.txt"
   }
  ],
  "health": {
-  "at": "2026-11-30T17:12:39Z",
+  "at": "2026-12-02T00:07:00Z",
   "channelsOk": 22,
   "channelsFail": 1,
   "transcribed": 10
