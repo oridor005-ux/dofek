@@ -4537,8 +4537,11 @@
    "caption": "ממשלה חדשה? #עושיםסדר #פוליטיקה ",
    "posted": "1796146679",
    "found": "2026-12-02T00:02:00Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7714391213394365703.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7714391213394365703.txt",
+   "insightIds": [
+    "ins-2026-12-02-ek55"
+   ]
   },
   {
    "id": "7714410040093969716",
@@ -4548,7 +4551,7 @@
    "caption": "השר כ״ץ בחר שלא להגיב. אנחנו נמשיך לחכות בסבלנות. בתקווה שלא ניחנק. #...",
    "posted": "1796151064",
    "found": "2026-12-02T00:03:19Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714410040093969716.txt"
   },
   {
@@ -4589,7 +4592,7 @@
    "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 💙",
    "posted": "1796163018",
    "found": "2026-12-02T00:04:38Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714461372574190866.txt"
   },
   {
@@ -4600,7 +4603,7 @@
    "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 💙",
    "posted": "1796162711",
    "found": "2026-12-02T00:05:02Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714460067524873479.txt"
   },
   {
@@ -4611,7 +4614,7 @@
    "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 💙",
    "posted": "1796162239",
    "found": "2026-12-02T00:05:25Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714458023162400008.txt"
   },
   {
@@ -4622,7 +4625,7 @@
    "caption": "קחו כלל, מי שבכלל צריך לשאול אותו אם חמאס ארגון טרור - הוא תומך טרור ",
    "posted": "1796161164",
    "found": "2026-12-02T00:06:01Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714453426502995218.txt"
   },
   {
@@ -4633,7 +4636,7 @@
    "caption": "נחמד😉",
    "posted": "1796146805",
    "found": "2026-12-02T00:06:37Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714391757718392082.txt"
   }
  ],
