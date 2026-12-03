@@ -4522,7 +4522,7 @@
    "caption": "בקיצור אני אומר שלא. #לומדים_עם_טיקטוק ",
    "posted": "1796219916",
    "found": "2026-12-03T05:18:26Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714705753155685640.txt"
   },
   {
@@ -4533,7 +4533,7 @@
    "caption": "אנחנו מחויבים לכם. #פוליטיקה #ישראל #צהל ",
    "posted": "1796216565",
    "found": "2026-12-03T05:19:14Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714691380731202868.txt"
   },
   {
@@ -4544,8 +4544,11 @@
    "caption": "ערוץ 14 פותחים חזית חדשה, והפעם: כלבת  #מהצדהשני ",
    "posted": "1796232626",
    "found": "2026-12-03T05:20:21Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7714760342324170004.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7714760342324170004.txt",
+   "insightIds": [
+    "ins-2026-12-03-rb26"
+   ]
   },
   {
    "id": "7714789901438307604",
@@ -4565,7 +4568,7 @@
    "caption": "אירוע מדאיג ביבנה: פעוטה נשכחה היום (ד') לבדה בגן ילדים נעול, ואותרה ...",
    "posted": "1796236097",
    "found": "2026-12-03T05:20:59Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714775266047937813.txt"
   },
   {
@@ -4576,7 +4579,7 @@
    "caption": "גדי איזנקוט חשף הערב כי נפגש אמש פעם נוספת עם נתניהו - ובין היתר דן א...",
    "posted": "1796234211",
    "found": "2026-12-03T05:21:21Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714767139189869845.txt"
   },
   {
@@ -4587,7 +4590,7 @@
    "caption": "וולקום טו דה ג׳נגל 🌴",
    "posted": "1796206093",
    "found": "2026-12-03T05:21:58Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714646374989565202.txt"
   },
   {
@@ -4598,8 +4601,11 @@
    "caption": "אנחנו מתחילים ללכת ברגל @romiravitz",
    "posted": "1796228566",
    "found": "2026-12-03T05:22:49Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7714742901246414088.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7714742901246414088.txt",
+   "insightIds": [
+    "ins-2026-12-03-bf09"
+   ]
   },
   {
    "id": "7714699671448374536",
@@ -4609,8 +4615,11 @@
    "caption": "3 שקרים שביבי סיפר כדי שתתעצבנו ותצאו להפגין - והאמת👆",
    "posted": "1796218500",
    "found": "2026-12-03T05:24:40Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7714699671448374536.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7714699671448374536.txt",
+   "insightIds": [
+    "ins-2026-12-03-tr91"
+   ]
   },
   {
    "id": "7714796648894827784",
@@ -4620,7 +4629,7 @@
    "caption": "די נו זה טוב מידי…",
    "posted": "1796241082",
    "found": "2026-12-03T05:25:05Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714796648894827784.txt"
   }
  ],
