@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T05:39:51.876Z",
+ "updated": "2026-12-04T05:52:01.920Z",
  "items": [
+  {
+   "id": "ab79793d4a34",
+   "kind": "headline",
+   "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566260#utm_source=RSS",
+   "topic": "econ",
+   "published": "2026-12-04T05:41:00.000Z",
+   "summary": "המסחר בת\"א יפתח גם הבוקר על רקע הדרמה הפוליטית • הבוקר ירידות חדות באסיה ובוול סטריט בעקבות חשש מהאטה בעסקי ה-AI • הדואליות חוזרות לת\"א בפערי ארביטרז' מעורבים • נתוני התעסוקה של ארה\"ב שיפורסמו אחר הצהריים, צפויים להצביע על האטה בקצב יצירת המשרות • גולדמן זאקס: המשקיעים בוול סטריט מוכנים להגדיל שוב…",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1677662936/COT_Pic/5-%D7%93%D7%91%D7%A8%D7%99%D7%9D_icj1ur.jpg",
+   "score": 0,
+   "alsoIn": [],
+   "important": false
+  },
   {
    "id": "ce9b2af302cf",
    "kind": "headline",
@@ -5610,20 +5624,6 @@
    "summary": "President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.",
    "image": "",
    "score": 1,
-   "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "b8a41cf75c8a",
-   "kind": "headline",
-   "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
-   "topic": "world",
-   "published": "2026-12-01T15:49:08.000Z",
-   "summary": "The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.",
-   "image": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg",
-   "score": 0,
    "alsoIn": [],
    "important": false
   }
