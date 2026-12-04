@@ -1,125 +1,6 @@
 {
  "items": [
   {
-   "id": "7699842981875977490",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7699842981875977490",
-   "caption": "לא מצביעים? אתם עדיין מצביעים... #בחירות #פוליטיקה ",
-   "posted": "1792759406",
-   "found": "2026-10-24T05:54:00Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699842981875977490.txt",
-   "insightIds": [
-    "ins-2026-10-18-fv64"
-   ]
-  },
-  {
-   "id": "7699787738324733191",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7699787738324733191",
-   "caption": "דני והצופיפיניקים - חלק 2 #צופים #אלימות #פוליטיקה ",
-   "posted": "1792746545",
-   "found": "2026-10-24T05:54:47Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699787738324733191.txt"
-  },
-  {
-   "id": "7699754042448284949",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7699754042448284949",
-   "caption": "בפרלמנט בחולון שאלו אותי את כל השאלות הכי קשות>> #ישראל #פוליטיקה #צבא ",
-   "posted": "1792738699",
-   "found": "2026-10-24T05:57:00Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699754042448284949.txt",
-   "note": "הטענות על החרדים נבדקו כבר בניתוח ins-2026-10-21-bn02"
-  },
-  {
-   "id": "7699841222034115861",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7699841222034115861",
-   "caption": "הותרו לפרסום שמותיהם של שני חללי צה\"ל שנפלו הבוקר בפיגוע בצומת יהודה,...",
-   "posted": "1792758996",
-   "found": "2026-10-24T05:57:06Z",
-   "status": "failed"
-  },
-  {
-   "id": "7699826559850499348",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7699826559850499348",
-   "caption": "כל החיים הצביעו למפלגה אחת, עד שהגיע הרגע שמחליטים אחרת. עוד 4 ימים ל...",
-   "posted": "1792755580",
-   "found": "2026-10-24T05:57:28Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699826559850499348.txt"
-  },
-  {
-   "id": "7699818549728120085",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7699818549728120085",
-   "caption": "סולם הבחירות של 100שטח ! פרק 8! 🗳️🪜 60 שניות על השעון והחקירה מתחילה....",
-   "posted": "1792753715",
-   "found": "2026-10-24T05:58:07Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699818549728120085.txt"
-  },
-  {
-   "id": "7699802637939559701",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7699802637939559701",
-   "caption": "אחד מתוך עשרה קולות בבחירות הקודמות הלכו לפח 👆 #בחירות #מתחתלרדאר #פת...",
-   "posted": "1792750011",
-   "found": "2026-10-24T05:58:50Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699802637939559701.txt",
-   "insightIds": [
-    "ins-2026-10-25-wv01"
-   ]
-  },
-  {
-   "id": "7699875830834515207",
-   "channel": "hadarmuchtar",
-   "name": "hadarmuchtar",
-   "url": "https://www.tiktok.com/@hadarmuchtar/video/7699875830834515207",
-   "caption": "#פוריו #בשבילך #ימין #שמאל #פוליטיקה ",
-   "posted": "1792767054",
-   "found": "2026-10-24T05:59:22Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7699875830834515207.txt",
-   "insightIds": [
-    "ins-2026-10-25-ra03"
-   ]
-  },
-  {
-   "id": "7699871637818117394",
-   "channel": "hadarmuchtar",
-   "name": "hadarmuchtar",
-   "url": "https://www.tiktok.com/@hadarmuchtar/video/7699871637818117394",
-   "caption": "#פוריו #בשבילך #ימין #שמאל #פוליטיקה ",
-   "posted": "1792766074",
-   "found": "2026-10-24T05:59:37Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699871637818117394.txt"
-  },
-  {
-   "id": "7699870139809828103",
-   "channel": "hadarmuchtar",
-   "name": "hadarmuchtar",
-   "url": "https://www.tiktok.com/@hadarmuchtar/video/7699870139809828103",
-   "caption": "#פוריו #בשבילך #ימין #שמאל #פוליטיקה ",
-   "posted": "1792765728",
-   "found": "2026-10-24T06:00:14Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7699870139809828103.txt"
-  },
-  {
    "id": "7700261872423013650",
    "channel": "ask__dani",
    "name": "ask__dani",
@@ -4631,10 +4512,117 @@
    "found": "2026-12-03T05:25:05Z",
    "status": "no-claims",
    "transcript": "data/transcripts/tt-7714796648894827784.txt"
+  },
+  {
+   "id": "7715095305322024199",
+   "channel": "ask__dani",
+   "name": "ask__dani",
+   "url": "https://www.tiktok.com/@ask__dani/video/7715095305322024199",
+   "caption": "בנט, ביבי, שינוי, ערבים. #פוליטיקה #בנט ",
+   "posted": "1796310613",
+   "found": "2026-12-04T06:08:05Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715095305322024199.txt"
+  },
+  {
+   "id": "7715079828071877889",
+   "channel": "roee.lotem",
+   "name": "roee.lotem",
+   "url": "https://www.tiktok.com/@roee.lotem/video/7715079828071877889",
+   "caption": "קצת סדר אם יש לכם חבר שלא עקב אחרי מה קרה כאן ב-24 שעות האחרונות עם ב...",
+   "posted": "1796307008",
+   "found": "2026-12-04T06:09:01Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715079828071877889.txt"
+  },
+  {
+   "id": "7715166186849225991",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7715166186849225991",
+   "caption": "ביום הבינלאומי לזכויות אנשים עם מוגבלות (3.12), הסיפור של קורל פלר מז...",
+   "posted": "1796327118",
+   "found": "2026-12-04T06:09:09Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7715162311287164167",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7715162311287164167",
+   "caption": "מי צריך רכב כשיש מזרן ים? בעקבות הגשמים הכבדים וההצפות באשדוד – תושב ...",
+   "posted": "1796326216",
+   "found": "2026-12-04T06:09:23Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715162311287164167.txt"
+  },
+  {
+   "id": "7715155498286238983",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7715155498286238983",
+   "caption": "עסקת ענק מפתיעה במשק: מייסד ענקית הסייבר Wiz, אסף רפפורט, רכש את הזיכ...",
+   "posted": "1796324631",
+   "found": "2026-12-04T06:09:24Z",
+   "status": "failed"
+  },
+  {
+   "id": "7715060681833270549",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7715060681833270549",
+   "caption": "מה עם בנט? #בנט #ביבי #בחירות @דני ",
+   "posted": "1796302548",
+   "found": "2026-12-04T06:10:07Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715060681833270549.txt"
+  },
+  {
+   "id": "7715129733364714760",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7715129733364714760",
+   "caption": "למי שמעוניין להתפקד לליכוד תשאירו פרטים בקישור בביו 💙 ",
+   "posted": "1796318631",
+   "found": "2026-12-04T06:10:23Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715129733364714760.txt"
+  },
+  {
+   "id": "7715086701902793991",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7715086701902793991",
+   "caption": "לא היה נוכל כזה שקרן כמו גדי אייזנקוט … עכשיו זה דווקא הזמן להתפקד לל...",
+   "posted": "1796308607",
+   "found": "2026-12-04T06:10:36Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7715070024259538183",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7715070024259538183",
+   "caption": "זה הזמן להתפקד לליכוד - כנסו לביו והשאירו פרטים ",
+   "posted": "1796304726",
+   "found": "2026-12-04T06:10:51Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715070024259538183.txt"
+  },
+  {
+   "id": "7715250903309323527",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7715250903309323527",
+   "caption": "עכשיו הבעיה היא שנתניהו בכלל התמודד.  ",
+   "posted": "1796346851",
+   "found": "2026-12-04T06:11:23Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715250903309323527.txt"
   }
  ],
  "health": {
-  "at": "2026-12-03T05:25:32Z",
+  "at": "2026-12-04T06:11:40Z",
   "channelsOk": 22,
   "channelsFail": 1,
   "transcribed": 10
