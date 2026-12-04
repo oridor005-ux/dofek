@@ -4521,8 +4521,11 @@
    "caption": "בנט, ביבי, שינוי, ערבים. #פוליטיקה #בנט ",
    "posted": "1796310613",
    "found": "2026-12-04T06:08:05Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7715095305322024199.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7715095305322024199.txt",
+   "insightIds": [
+    "ins-2026-12-04-bn01"
+   ]
   },
   {
    "id": "7715079828071877889",
@@ -4532,7 +4535,7 @@
    "caption": "קצת סדר אם יש לכם חבר שלא עקב אחרי מה קרה כאן ב-24 שעות האחרונות עם ב...",
    "posted": "1796307008",
    "found": "2026-12-04T06:09:01Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715079828071877889.txt"
   },
   {
@@ -4553,7 +4556,7 @@
    "caption": "מי צריך רכב כשיש מזרן ים? בעקבות הגשמים הכבדים וההצפות באשדוד – תושב ...",
    "posted": "1796326216",
    "found": "2026-12-04T06:09:23Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715162311287164167.txt"
   },
   {
@@ -4574,8 +4577,11 @@
    "caption": "מה עם בנט? #בנט #ביבי #בחירות @דני ",
    "posted": "1796302548",
    "found": "2026-12-04T06:10:07Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7715060681833270549.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7715060681833270549.txt",
+   "insightIds": [
+    "ins-2026-12-04-bn01"
+   ]
   },
   {
    "id": "7715129733364714760",
@@ -4585,7 +4591,7 @@
    "caption": "למי שמעוניין להתפקד לליכוד תשאירו פרטים בקישור בביו 💙 ",
    "posted": "1796318631",
    "found": "2026-12-04T06:10:23Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715129733364714760.txt"
   },
   {
@@ -4606,8 +4612,11 @@
    "caption": "זה הזמן להתפקד לליכוד - כנסו לביו והשאירו פרטים ",
    "posted": "1796304726",
    "found": "2026-12-04T06:10:51Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7715070024259538183.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7715070024259538183.txt",
+   "insightIds": [
+    "ins-2026-12-04-sh02"
+   ]
   },
   {
    "id": "7715250903309323527",
@@ -4617,7 +4626,7 @@
    "caption": "עכשיו הבעיה היא שנתניהו בכלל התמודד.  ",
    "posted": "1796346851",
    "found": "2026-12-04T06:11:23Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715250903309323527.txt"
   }
  ],
