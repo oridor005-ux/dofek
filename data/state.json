@@ -925,10 +925,11 @@
   "ec9eeab7d2ee",
   "49dbc4242bed",
   "f3902871b186",
-  "ce9b2af302cf"
+  "ce9b2af302cf",
+  "7d56b42a86de"
  ],
  "pending": [],
- "lastRun": "2026-12-05T07:55:16.310Z",
+ "lastRun": "2026-12-05T13:56:16.809Z",
  "ownerKeySet": true,
  "ntfyTokenSet": true,
  "testPush": {
@@ -953,12 +954,12 @@
      "HTTP 403": 3
     }
    },
-   "at": "2026-12-05T07:55:16.310Z"
+   "at": "2026-12-05T13:56:16.809Z"
   },
-  "lastNewItemAt": "2026-12-05T07:55:16.310Z",
-  "lastPushOkAt": "2026-12-05T07:55:16.310Z",
-  "googleOkAt": "2026-12-05T07:55:16.310Z"
+  "lastNewItemAt": "2026-12-05T13:56:16.809Z",
+  "lastPushOkAt": "2026-12-05T13:56:16.809Z",
+  "googleOkAt": "2026-12-05T13:56:16.809Z"
  },
- "lastFullAt": "2026-12-05T07:55:16.310Z",
+ "lastFullAt": "2026-12-05T13:56:16.809Z",
  "webPushSubscribers": 2
 }
