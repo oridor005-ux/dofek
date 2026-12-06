@@ -1,121 +1,6 @@
 {
  "items": [
   {
-   "id": "7700671215064632584",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7700671215064632584",
-   "caption": "הבן אדם גאון. #פוליטיקה #ביבי #בחירות ",
-   "posted": "1792952248",
-   "found": "2026-10-26T05:58:02Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7700671215064632584.txt",
-   "insightIds": [
-    "ins-2026-10-26-ad02"
-   ]
-  },
-  {
-   "id": "7700644504507878674",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7700644504507878674",
-   "caption": "והופ, סיימנו. #בחירות #פוליטיקה #עושיםסדר #ישר ",
-   "posted": "1792946026",
-   "found": "2026-10-26T05:59:44Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700644504507878674.txt"
-  },
-  {
-   "id": "7700571469113232641",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7700571469113232641",
-   "caption": "ביחד - Assemble #ביחד #בחירות #foryou #פוליטיקה ",
-   "posted": "1792929025",
-   "found": "2026-10-26T05:59:57Z",
-   "status": "no-speech"
-  },
-  {
-   "id": "7700514085397384469",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7700514085397384469",
-   "caption": "שבוע טוב ישראל. השבוע  זה קורה.💙🇮🇱 בשלישי מצביעים \"רק\" בקלפי ומתחילים...",
-   "posted": "1792915660",
-   "found": "2026-10-26T06:00:21Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700514085397384469.txt"
-  },
-  {
-   "id": "7700481275479510292",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7700481275479510292",
-   "caption": "ביקשתי מעמית סגל שיסביר לי, מה יש ימני בממשלה הזו?  #ימין #ישראל #פול...",
-   "posted": "1792908020",
-   "found": "2026-10-26T06:01:21Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7700481275479510292.txt",
-   "insightIds": [
-    "ins-2026-10-27-bn11"
-   ]
-  },
-  {
-   "id": "7700632652629560594",
-   "channel": "roee.lotem",
-   "name": "roee.lotem",
-   "url": "https://www.tiktok.com/@roee.lotem/video/7700632652629560594",
-   "caption": "נמות ולא נתגייס? תסריט: נעמה הראל פקידה: יעל ישראלי מת ולא התגייס: מג...",
-   "posted": "1792943266",
-   "found": "2026-10-26T06:02:28Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700632652629560594.txt"
-  },
-  {
-   "id": "7700697845791329557",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7700697845791329557",
-   "caption": "חנה שפיצר מהיישוב אפרת שבגוש עציון ושותפה ב״שדולת המשרתים״, אם לשלושה...",
-   "posted": "1792958444",
-   "found": "2026-10-26T06:03:16Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700697845791329557.txt"
-  },
-  {
-   "id": "7700694981777952021",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7700694981777952021",
-   "caption": "הניצחון המוחלט מול המציאות בשטח: כך חמאס שיקם את שורותיו שלוש שנים לת...",
-   "posted": "1792957778",
-   "found": "2026-10-26T06:03:50Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700694981777952021.txt"
-  },
-  {
-   "id": "7700676453377101057",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7700676453377101057",
-   "caption": "כל החיים הצביעו למפלגה אחת, עד שהגיע הרגע שמחליטים אחרת. עוד 2 ימים ל...",
-   "posted": "1792953466",
-   "found": "2026-10-26T06:04:24Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700676453377101057.txt"
-  },
-  {
-   "id": "7700636796744469780",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7700636796744469780",
-   "caption": "אי אפשר בלי דל״פ מ@Danit Greenberg ",
-   "posted": "1792944228",
-   "found": "2026-10-26T06:05:28Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700636796744469780.txt"
-  },
-  {
    "id": "7701038118203395336",
    "channel": "ask__dani",
    "name": "ask__dani",
@@ -4618,12 +4503,120 @@
    "insightIds": [
     "ins-2026-12-06-tb02"
    ]
+  },
+  {
+   "id": "7716160468456426772",
+   "channel": "naftalibennett_official",
+   "name": "naftalibennett_official",
+   "url": "https://www.tiktok.com/@naftalibennett_official/video/7716160468456426772",
+   "caption": "ההבטחה שלנו בבחירות הייתה מהפכת משרתים, ואני עומד על זה.  לא נפקיר את...",
+   "posted": "1796558614",
+   "found": "2026-12-06T14:32:55Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716160468456426772.txt"
+  },
+  {
+   "id": "7715887355701251348",
+   "channel": "guyzo",
+   "name": "guyzo",
+   "url": "https://www.tiktok.com/@guyzo/video/7715887355701251348",
+   "caption": "תייגו חברה שהיא רוטציה וחברה שהיא מוטציה ואל תגידו להן מי זאת מי #מהצ...",
+   "posted": "1796495027",
+   "found": "2026-12-06T14:34:36Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7715887355701251348.txt"
+  },
+  {
+   "id": "7716198158740606229",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716198158740606229",
+   "caption": "אף עין לא נותרה יבשה: שלוש שנים אחרי שנפצע קשה במלחמת חרבות ברזל ועדי...",
+   "posted": "1796567390",
+   "found": "2026-12-06T14:34:59Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716198158740606229.txt"
+  },
+  {
+   "id": "7716189190509301012",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716189190509301012",
+   "caption": "ארגון הבריאות העולמי קובע רשמית שעשן הקנאביס עצמו מכיל חומרים מסרטנים...",
+   "posted": "1796565302",
+   "found": "2026-12-06T14:35:33Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716189190509301012.txt"
+  },
+  {
+   "id": "7716176587439312180",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716176587439312180",
+   "caption": "בזמן שהתנים משתלטים על הרחובות, הכלבה הזאת החליטה להזכיר לכולם מי באמ...",
+   "posted": "1796562367",
+   "found": "2026-12-06T14:35:55Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716176587439312180.txt"
+  },
+  {
+   "id": "7716190495466179848",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7716190495466179848",
+   "caption": "זה הזמן להתפקד לליכוד - כנסו לקישור בביו והשאירו פרטים 💙🙏",
+   "posted": "1796565610",
+   "found": "2026-12-06T14:36:14Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7716184684522245383",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7716184684522245383",
+   "caption": "זה הזמן להתפקד לליכוד - כנסו לקישור בביו והשאירו פרטים 💙🙏",
+   "posted": "1796564255",
+   "found": "2026-12-06T14:37:02Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716184684522245383.txt"
+  },
+  {
+   "id": "7716184088410901778",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7716184088410901778",
+   "caption": "זה הזמן להתפקד לליכוד - כנסו לקישור בביו והשאירו פרטים",
+   "posted": "1796564114",
+   "found": "2026-12-06T14:37:17Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7716196633813323026",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7716196633813323026",
+   "caption": "אל תתפטרו !    ת ל ח מ ו",
+   "posted": "1796567036",
+   "found": "2026-12-06T14:37:35Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716196633813323026.txt"
+  },
+  {
+   "id": "7716149985917553928",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7716149985917553928",
+   "caption": "אלמוג כהן נגד יונתן שלו:",
+   "posted": "1796556173",
+   "found": "2026-12-06T14:37:56Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716149985917553928.txt"
   }
  ],
  "health": {
-  "at": "2026-12-05T14:37:05Z",
-  "channelsOk": 21,
-  "channelsFail": 2,
+  "at": "2026-12-06T14:38:42Z",
+  "channelsOk": 22,
+  "channelsFail": 1,
   "transcribed": 10
  }
 }
