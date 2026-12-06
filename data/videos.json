@@ -4513,8 +4513,11 @@
    "caption": "למי שעדיין חושב שהכל זה ״רק לא ביבי״",
    "posted": "1796470304",
    "found": "2026-12-05T14:31:32Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7715781165378030868.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7715781165378030868.txt",
+   "insightIds": [
+    "ins-2026-12-06-rl01"
+   ]
   },
   {
    "id": "7715412073513209109",
@@ -4534,7 +4537,7 @@
    "caption": "הממשלה שתקום בימים הקרובים היא לא ממשלת חלומותי. סברתי, ועודני סבור, ...",
    "posted": "1796382587",
    "found": "2026-12-05T14:32:05Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715404447119183156.txt"
   },
   {
@@ -4555,7 +4558,7 @@
    "caption": "ביבי גאון.",
    "posted": "1796385329",
    "found": "2026-12-05T14:33:00Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715416211567365382.txt"
   },
   {
@@ -4566,7 +4569,7 @@
    "caption": "זה הזמן להתפקד לליכוד- להתפקדות כנסו ללינק בביו",
    "posted": "1796393589",
    "found": "2026-12-05T14:33:34Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715451678559980808.txt"
   },
   {
@@ -4577,7 +4580,7 @@
    "caption": "זה הזמן להתפקד לליכוד- השאירו פרטים בלינק בביו ",
    "posted": "1796382029",
    "found": "2026-12-05T14:34:42Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715402036178603282.txt"
   },
   {
@@ -4588,7 +4591,7 @@
    "caption": "להתפקדות לליכוד זה הזמן! כנסו לקישור בביו והשאירו פרטים 💙",
    "posted": "1796370681",
    "found": "2026-12-05T14:35:12Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7715353298781408518.txt"
   },
   {
@@ -4599,7 +4602,7 @@
    "caption": "גדי, רוץ תקים עם המשותפת, רק אל תחרטט ",
    "posted": "1796280857",
    "found": "2026-12-05T14:35:54Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7714967505256582418.txt"
   },
   {
@@ -4610,8 +4613,11 @@
    "caption": "התבזותם זהו עונשם, תקימו קדימה ",
    "posted": "1796204528",
    "found": "2026-12-05T14:36:21Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7714639646323412230.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7714639646323412230.txt",
+   "insightIds": [
+    "ins-2026-12-06-tb02"
+   ]
   }
  ],
  "health": {
