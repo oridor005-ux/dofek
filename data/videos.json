@@ -1,125 +1,6 @@
 {
  "items": [
   {
-   "id": "7701038118203395336",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7701038118203395336",
-   "caption": "לי אין מילים. ולכם? #בחירות #פוליטיקה ",
-   "posted": "1793037669",
-   "found": "2026-10-27T05:54:58Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701038118203395336.txt",
-   "insightIds": [
-    "ins-2026-10-27-ab22"
-   ]
-  },
-  {
-   "id": "7700949212602715400",
-   "channel": "ask__dani",
-   "name": "ask__dani",
-   "url": "https://www.tiktok.com/@ask__dani/video/7700949212602715400",
-   "caption": "רק כי שאלתם 😎 #בחירות #פוליטיקה ",
-   "posted": "1793016968",
-   "found": "2026-10-27T05:55:49Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700949212602715400.txt"
-  },
-  {
-   "id": "7701201387857644820",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7701201387857644820",
-   "caption": "פלורנטין, לא מפסיקים עד שכולם משתכנעים! היום מצביעים ׳רק׳ ומתחילים לת...",
-   "posted": "1793075687",
-   "found": "2026-10-27T05:56:06Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701201387857644820.txt"
-  },
-  {
-   "id": "7701024013845400833",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7701024013845400833",
-   "caption": "בין הפרלמנטים עוצר לטרופית וסביח אצל עובד🔥 #פוריו #ישראל #בחירות ",
-   "posted": "1793034384",
-   "found": "2026-10-27T05:56:29Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701024013845400833.txt"
-  },
-  {
-   "id": "7700995028524551442",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7700995028524551442",
-   "caption": "",
-   "posted": "1793027635",
-   "found": "2026-10-27T05:56:46Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700995028524551442.txt"
-  },
-  {
-   "id": "7700949371059195143",
-   "channel": "roee.lotem",
-   "name": "roee.lotem",
-   "url": "https://www.tiktok.com/@roee.lotem/video/7700949371059195143",
-   "caption": "למי אני מצביע ולמה? רוצים להתייעץ - בואו לפרטי",
-   "posted": "1793017005",
-   "found": "2026-10-27T05:57:29Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7700949371059195143.txt",
-   "insightIds": [
-    "ins-2026-10-27-lv33"
-   ]
-  },
-  {
-   "id": "7701065822147513621",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701065822147513621",
-   "caption": "איפה השרים של הליכוד? | חיים לוינסון איפה דיכטר? איפה סילמן? איפה ברק...",
-   "posted": "1793044116",
-   "found": "2026-10-27T05:57:54Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701065822147513621.txt"
-  },
-  {
-   "id": "7701015079369723157",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701015079369723157",
-   "caption": "סולם הבחירות של 100שטח ! פרק 9! 🗳️🪜 60 שניות על השעון והחקירה מתחילה....",
-   "posted": "1793032304",
-   "found": "2026-10-27T05:58:22Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701015079369723157.txt"
-  },
-  {
-   "id": "7701000284549614854",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701000284549614854",
-   "caption": "בזמן שסבבי המילואים נמשכים, החיים בבית לא עוצרים. נועם סובוביץ׳, משרת...",
-   "posted": "1793028858",
-   "found": "2026-10-27T05:58:43Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701000284549614854.txt",
-   "insightIds": [
-    "ins-2026-10-27-bn11"
-   ]
-  },
-  {
-   "id": "7700991495456722228",
-   "channel": "lusil_blek",
-   "name": "lusil_blek",
-   "url": "https://www.tiktok.com/@lusil_blek/video/7700991495456722228",
-   "caption": "⁨\tפרק אחרון! המפלגה המנצחת שלנו היא…",
-   "posted": "1793026814",
-   "found": "2026-10-27T05:59:38Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7700991495456722228.txt"
-  },
-  {
    "id": "7701414588859960596",
    "channel": "naftalibennett_official",
    "name": "naftalibennett_official",
@@ -4614,10 +4495,118 @@
    "found": "2026-12-06T14:37:56Z",
    "status": "no-claims",
    "transcript": "data/transcripts/tt-7716149985917553928.txt"
+  },
+  {
+   "id": "7716597244916452616",
+   "channel": "ask__dani",
+   "name": "ask__dani",
+   "url": "https://www.tiktok.com/@ask__dani/video/7716597244916452616",
+   "caption": "ביי ביי שוויון בנטל #פוליטיקה #בחירות ",
+   "posted": "1796660315",
+   "found": "2026-12-07T17:15:53Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716597244916452616.txt"
+  },
+  {
+   "id": "7716295669929004309",
+   "channel": "naftalibennett_official",
+   "name": "naftalibennett_official",
+   "url": "https://www.tiktok.com/@naftalibennett_official/video/7716295669929004309",
+   "caption": "לא נשארתי לבד. #ישראל #פוליטיקה ",
+   "posted": "1796590099",
+   "found": "2026-12-07T17:16:11Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716295669929004309.txt"
+  },
+  {
+   "id": "7716251527152717108",
+   "channel": "idaneretz",
+   "name": "idaneretz",
+   "url": "https://www.tiktok.com/@idaneretz/video/7716251527152717108",
+   "caption": "מתווה הפטור מגיוס של איזנקוט",
+   "posted": "1796579816",
+   "found": "2026-12-07T17:17:01Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716251527152717108.txt"
+  },
+  {
+   "id": "7716263245815844117",
+   "channel": "guyzo",
+   "name": "guyzo",
+   "url": "https://www.tiktok.com/@guyzo/video/7716263245815844117",
+   "caption": "מה ההבדל בין רשימת המטרות הנוכחית של ליברמן לבין זו שלפני הבחירות? כמ...",
+   "posted": "1796582545",
+   "found": "2026-12-07T17:17:35Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716263245815844117.txt"
+  },
+  {
+   "id": "7716597576358759681",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716597576358759681",
+   "caption": "בהלה בבגדאד: שלושה אריות נמלטו מחווה לאחר שטרפו את השומר, וטרם נלכדו ...",
+   "posted": "1796660384",
+   "found": "2026-12-07T17:17:51Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7716581684900138292",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716581684900138292",
+   "caption": "בעקבות העברת השליטה ליזם חרדי: רשתות אייס, אוטודיפו, ביתילי ואורבן יי...",
+   "posted": "1796656690",
+   "found": "2026-12-07T17:18:03Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716581684900138292.txt"
+  },
+  {
+   "id": "7716568464860744981",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716568464860744981",
+   "caption": "גדי איזנקוט בקבר של בנו גל ז\"ל הבוקר, שלוש שנים לאחר שנפל בקרב בעזה ​...",
+   "posted": "1796653612",
+   "found": "2026-12-07T17:18:17Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716568464860744981.txt"
+  },
+  {
+   "id": "7716240215765044488",
+   "channel": "lusil_blek",
+   "name": "lusil_blek",
+   "url": "https://www.tiktok.com/@lusil_blek/video/7716240215765044488",
+   "caption": "⁨\tמדריך להדבקת ריסים 👀 שחוסך לי מאות שקלים בשנה! כל הלינקים בערוץ ״שב...",
+   "posted": "1796577190",
+   "found": "2026-12-07T17:18:30Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7716582790367661319",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7716582790367661319",
+   "caption": "חלק 2 של הסיפור של אריה שיצא מכת לב טהור  @אריה ספינר ",
+   "posted": "1796656949",
+   "found": "2026-12-07T17:19:20Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716582790367661319.txt"
+  },
+  {
+   "id": "7716512918296120597",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7716512918296120597",
+   "caption": "3 שנים לנפילתו של גל איזנקוט ❤️‍🩹 #איזנקוט #מתחתלרדאר #מלחמתחרבותברזל ",
+   "posted": "1796640675",
+   "found": "2026-12-07T17:19:50Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716512918296120597.txt"
   }
  ],
  "health": {
-  "at": "2026-12-06T14:38:42Z",
+  "at": "2026-12-07T17:20:38Z",
   "channelsOk": 22,
   "channelsFail": 1,
   "transcribed": 10
