@@ -4512,7 +4512,7 @@
    "caption": "ההבטחה שלנו בבחירות הייתה מהפכת משרתים, ואני עומד על זה.  לא נפקיר את...",
    "posted": "1796558614",
    "found": "2026-12-06T14:32:55Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716160468456426772.txt"
   },
   {
@@ -4523,8 +4523,11 @@
    "caption": "תייגו חברה שהיא רוטציה וחברה שהיא מוטציה ואל תגידו להן מי זאת מי #מהצ...",
    "posted": "1796495027",
    "found": "2026-12-06T14:34:36Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7715887355701251348.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7715887355701251348.txt",
+   "insightIds": [
+    "ins-2026-12-07-rot1"
+   ]
   },
   {
    "id": "7716198158740606229",
@@ -4534,7 +4537,7 @@
    "caption": "אף עין לא נותרה יבשה: שלוש שנים אחרי שנפצע קשה במלחמת חרבות ברזל ועדי...",
    "posted": "1796567390",
    "found": "2026-12-06T14:34:59Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716198158740606229.txt"
   },
   {
@@ -4545,7 +4548,7 @@
    "caption": "ארגון הבריאות העולמי קובע רשמית שעשן הקנאביס עצמו מכיל חומרים מסרטנים...",
    "posted": "1796565302",
    "found": "2026-12-06T14:35:33Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716189190509301012.txt"
   },
   {
@@ -4556,7 +4559,7 @@
    "caption": "בזמן שהתנים משתלטים על הרחובות, הכלבה הזאת החליטה להזכיר לכולם מי באמ...",
    "posted": "1796562367",
    "found": "2026-12-06T14:35:55Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716176587439312180.txt"
   },
   {
@@ -4577,7 +4580,7 @@
    "caption": "זה הזמן להתפקד לליכוד - כנסו לקישור בביו והשאירו פרטים 💙🙏",
    "posted": "1796564255",
    "found": "2026-12-06T14:37:02Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716184684522245383.txt"
   },
   {
@@ -4598,7 +4601,7 @@
    "caption": "אל תתפטרו !    ת ל ח מ ו",
    "posted": "1796567036",
    "found": "2026-12-06T14:37:35Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716196633813323026.txt"
   },
   {
@@ -4609,7 +4612,7 @@
    "caption": "אלמוג כהן נגד יונתן שלו:",
    "posted": "1796556173",
    "found": "2026-12-06T14:37:56Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716149985917553928.txt"
   }
  ],
