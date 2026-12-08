@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:06:11.154Z",
+ "updated": "2026-12-08T16:16:00.629Z",
  "items": [
   {
    "id": "eacb7d8f4946",
@@ -75,6 +75,20 @@
    "id": "50dd3d04485a",
    "kind": "headline",
    "title": "עליות בוול סטריט; מטא עולה ב-2%, טסלה שוב יורדת",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566643#utm_source=RSS",
+   "topic": "econ",
+   "published": "2026-12-08T15:15:00.000Z",
+   "summary": "נאסד\"ק עולה ב-0.7% • טסלה מחקה 220 מיליארד דולר ביומיים • בורסת פרנקפורט עולה בכ-0.2% ברקע ניצחון הימין הקיצוני בבחירות במחוז המזרחי • הבורסה בדרום קוריאה קפצה בכ-2% • המשקיעים דרוכים לקראת החלטת הריבית של הפד מחר",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1765899591/direct/AP22040486850744_oftjdv.jpg",
+   "score": 4,
+   "alsoIn": [],
+   "important": true
+  },
+  {
+   "id": "988ebf4b03ad",
+   "kind": "headline",
+   "title": "וול סטריט מחקה את העליות; טסלה ואנבידיה שוב יורדות",
    "source": "גלובס",
    "url": "https://www.globes.co.il/news/article.aspx?did=1001566643#utm_source=RSS",
    "topic": "econ",
@@ -5610,20 +5624,6 @@
    "summary": "",
    "image": "",
    "score": 1,
-   "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "ca244df698c0",
-   "kind": "headline",
-   "title": "Pedro Sánchez’s Rule Ends as Spain’s Right Wins Snap Election, With Vox as Junior Partner: how 6 outlets framed it",
-   "source": "NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXQxeVBiUFJPZzdDc0xQYlJXX1h5WnRZaHlCWjZUa21FdWt4OWFqcXdhVVVRZEhvbFE5TmtFcHdSSkJTSUtGcXRjcC1BUWlLU0VYYktVU0Nla1VSOTFkQXhMLU1RS2hCVS1GSDJTOWZLZ2tDbDJiNnExRm1OSGlxaFdGRlpDVDR2a29KWGdDZndXaFgxSTBjcmVXM3NqV2w3WlNMbXRBNFYtb183VXpodTlWRWprajZSX0w0WlBDaEFpZ0Z5Um1ldzJCUmxNcFJWTUhBVzhDZjBrUU42T0pXQ29HeF9LWC02b2c?oc=5",
-   "topic": "world",
-   "published": "2026-12-05T23:20:02.000Z",
-   "summary": "",
-   "image": "",
-   "score": 0,
    "alsoIn": [],
    "important": false
   }

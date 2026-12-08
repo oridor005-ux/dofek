@@ -954,10 +954,11 @@
   "50dd3d04485a",
   "9da48cc01277",
   "42ed6e4d9d4c",
-  "07c5a53ebf32"
+  "07c5a53ebf32",
+  "988ebf4b03ad"
  ],
  "pending": [],
- "lastRun": "2026-12-08T16:06:11.154Z",
+ "lastRun": "2026-12-08T16:16:00.629Z",
  "ownerKeySet": true,
  "ntfyTokenSet": true,
  "testPush": {
@@ -988,8 +989,8 @@
    },
    "at": "2026-12-08T16:06:11.154Z"
   },
-  "lastNewItemAt": "2026-12-08T16:06:11.154Z",
-  "lastPushOkAt": "2026-12-08T16:06:11.154Z",
+  "lastNewItemAt": "2026-12-08T16:16:00.629Z",
+  "lastPushOkAt": "2026-12-08T16:16:00.629Z",
   "googleOkAt": "2026-12-08T07:59:32.547Z"
  },
  "lastFullAt": "2026-12-08T16:06:11.154Z",
