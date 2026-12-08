@@ -4504,7 +4504,7 @@
    "caption": "ביי ביי שוויון בנטל #פוליטיקה #בחירות ",
    "posted": "1796660315",
    "found": "2026-12-07T17:15:53Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716597244916452616.txt"
   },
   {
@@ -4515,7 +4515,7 @@
    "caption": "לא נשארתי לבד. #ישראל #פוליטיקה ",
    "posted": "1796590099",
    "found": "2026-12-07T17:16:11Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716295669929004309.txt"
   },
   {
@@ -4526,8 +4526,11 @@
    "caption": "מתווה הפטור מגיוס של איזנקוט",
    "posted": "1796579816",
    "found": "2026-12-07T17:17:01Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716251527152717108.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716251527152717108.txt",
+   "insightIds": [
+    "ins-2026-12-08-hr13"
+   ]
   },
   {
    "id": "7716263245815844117",
@@ -4537,8 +4540,11 @@
    "caption": "מה ההבדל בין רשימת המטרות הנוכחית של ליברמן לבין זו שלפני הבחירות? כמ...",
    "posted": "1796582545",
    "found": "2026-12-07T17:17:35Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716263245815844117.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716263245815844117.txt",
+   "insightIds": [
+    "ins-2026-12-08-lb01"
+   ]
   },
   {
    "id": "7716597576358759681",
@@ -4558,7 +4564,7 @@
    "caption": "בעקבות העברת השליטה ליזם חרדי: רשתות אייס, אוטודיפו, ביתילי ואורבן יי...",
    "posted": "1796656690",
    "found": "2026-12-07T17:18:03Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716581684900138292.txt"
   },
   {
@@ -4569,7 +4575,7 @@
    "caption": "גדי איזנקוט בקבר של בנו גל ז\"ל הבוקר, שלוש שנים לאחר שנפל בקרב בעזה ​...",
    "posted": "1796653612",
    "found": "2026-12-07T17:18:17Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716568464860744981.txt"
   },
   {
@@ -4590,8 +4596,11 @@
    "caption": "חלק 2 של הסיפור של אריה שיצא מכת לב טהור  @אריה ספינר ",
    "posted": "1796656949",
    "found": "2026-12-07T17:19:20Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716582790367661319.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716582790367661319.txt",
+   "insightIds": [
+    "ins-2026-12-08-lt01"
+   ]
   },
   {
    "id": "7716512918296120597",
@@ -4601,7 +4610,7 @@
    "caption": "3 שנים לנפילתו של גל איזנקוט ❤️‍🩹 #איזנקוט #מתחתלרדאר #מלחמתחרבותברזל ",
    "posted": "1796640675",
    "found": "2026-12-07T17:19:50Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716512918296120597.txt"
   }
  ],
