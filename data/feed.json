@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:16:00.629Z",
+ "updated": "2026-12-08T16:17:53.551Z",
  "items": [
   {
    "id": "eacb7d8f4946",
@@ -603,6 +603,20 @@
    "published": "2026-12-08T10:02:32.000Z",
    "summary": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg",
+   "score": 0,
+   "alsoIn": [],
+   "important": false
+  },
+  {
+   "id": "5290c34fa0c6",
+   "kind": "headline",
+   "title": "\"כמו תאצ'ר\": זעם בבריטניה על מס נטפליקס של הממשלה",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566592#utm_source=RSS",
+   "topic": "econ",
+   "published": "2026-12-08T09:33:00.000Z",
+   "summary": "כדי לממן את שידורי ה־BBC, שרת התקשורת בבריטניה מעוניינת להשית אגרת טלוויזיה גם על מי שצופים בשירותי סטרימינג בלבד, ועד כה היו פטורים מכך • התוכנית עוררה התנגדות גדולה, כשגם במפלגת השלטון יש מי שמסתייגים ממנה • ואיך קשור לעניין דונלד טראמפ?",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796649289/shutterstock_2760770089_1_a69c28.jpg",
    "score": 0,
    "alsoIn": [],
    "important": false
@@ -5610,20 +5624,6 @@
    "summary": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
    "score": 0,
-   "alsoIn": [],
-   "important": false
-  },
-  {
-   "id": "226e678a192b",
-   "kind": "headline",
-   "title": "‘I lost my leg … Isn’t that real?’: Gaza girl tells Anadolu after NBC pulls ad opposing US military aid to Israel",
-   "source": "US Muslims",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRWE0MDZJWlVWTWdneVFTSUxpNUlWWTRPYVpGM2QtSmZFMDQybGwySzNHZi1odUtLNTJIN2RaWDdJazk1MC1RUmtDN0trLTRKOXh5cXh3X0pDcExTTUw1VGhYRE5rQXR3MlNMVFh2ZTg2dDRGUWw5UmcwMGpSMVM1cHdfdlJoLUZ1dGwwRGFxcVYtNUZLNml5b3phdXpyV2VDRXhQa0kwNXlCMjVTZmfSAb4BQVVfeXFMTVpwdDE5ZldFVjFxUnZUS2ZnMW9SZ0NkQk5LSEtUUGRuWWtXNmRiMFd0Rm8xT1MyWms2ZG1oLWxQR2hLaGp5VzNuOUZLc0tSWHdUUzRzazMyclc0czZ6SFpreUtGQ2hWYmN4SHZnWUp4WGNYS3FvRjZRUUhWX2Zja0xSeER4S25iWW1KVndwcmNYR200UzBCdWZGRXg1T0dWTG9aMnBCMExqWmNLZDM0LV9tRmJsdzlXSlFISDBBUQ?oc=5",
-   "topic": "defense",
-   "published": "2026-12-05T23:46:38.000Z",
-   "summary": "",
-   "image": "",
-   "score": 1,
    "alsoIn": [],
    "important": false
   }
