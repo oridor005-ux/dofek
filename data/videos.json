@@ -1,121 +1,6 @@
 {
  "items": [
   {
-   "id": "7701414588859960596",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7701414588859960596",
-   "caption": "המון צעירים עוד לא הצביעו. צאו מהבית ותשפיעו על העתיד שלכם כאן בישראל...",
-   "posted": "1793125324",
-   "found": "2026-10-28T06:00:34Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701414588859960596.txt"
-  },
-  {
-   "id": "7701372413644295444",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7701372413644295444",
-   "caption": "שכנעתי אבא ללוחם שהצביע כל החיים ביבי, להצביע 'רק' בקלפי. בשביל הבן ש...",
-   "posted": "1793115502",
-   "found": "2026-10-28T06:00:56Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701372413644295444.txt"
-  },
-  {
-   "id": "7701362486502526260",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7701362486502526260",
-   "caption": "זרחו, איפה אתה עושה מילואים? #ישראל #בחירות  #פוליטיקה #ארץנהדרת ",
-   "posted": "1793113190",
-   "found": "2026-10-28T06:01:15Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701362486502526260.txt"
-  },
-  {
-   "id": "7701422270257876245",
-   "channel": "guyzo",
-   "name": "guyzo",
-   "url": "https://www.tiktok.com/@guyzo/video/7701422270257876245",
-   "caption": "תוצאות האמת כבר בדרך, אבל החלק הקשה עוד לפנינו. חכו עם השמפניה #מהצדה...",
-   "posted": "1793127111",
-   "found": "2026-10-28T06:01:55Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701422270257876245.txt"
-  },
-  {
-   "id": "7701446567332515092",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701446567332515092",
-   "caption": "עמית סגל: הציבור הצביע נגד המשיך כהונתו של נתניהו ונגד הקואליציה שברא...",
-   "posted": "1793132776",
-   "found": "2026-10-28T06:02:11Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701446567332515092.txt",
-   "insightIds": [
-    "ins-2026-10-28-sgl1"
-   ]
-  },
-  {
-   "id": "7701442163577572628",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701442163577572628",
-   "caption": "מדגמי הבחירות של 2026: יתרון לגוש השינוי, גוש נתניהו מתרסק ל-50 מנדטי...",
-   "posted": "1793131750",
-   "found": "2026-10-28T06:02:19Z",
-   "status": "no-speech"
-  },
-  {
-   "id": "7701412539674021140",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701412539674021140",
-   "caption": "דני בולר כותב בפוסט: אני לא יודע מאיפה השאננות. אני גר בשכונה שתוּיגה...",
-   "posted": "1793124845",
-   "found": "2026-10-28T06:02:32Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701412539674021140.txt"
-  },
-  {
-   "id": "7701427321231641874",
-   "channel": "lusil_blek",
-   "name": "lusil_blek",
-   "url": "https://www.tiktok.com/@lusil_blek/video/7701427321231641874",
-   "caption": "יאללה פוש אחרון!",
-   "posted": "1793128288",
-   "found": "2026-10-28T06:02:56Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701427321231641874.txt"
-  },
-  {
-   "id": "7701467092263898389",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7701467092263898389",
-   "caption": "מה המשמעות של התוצאות?  #בחירות #ראשהממשלה #עםישראלחייי🇮🇱 ",
-   "posted": "1793137549",
-   "found": "2026-10-28T06:03:37Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701467092263898389.txt",
-   "insightIds": [
-    "ins-2026-10-28-mlr1"
-   ]
-  },
-  {
-   "id": "7701416378305301768",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7701416378305301768",
-   "caption": "ולמי אתם הצבעתם בבחירות הקודמות? 🗳️",
-   "posted": "1793125744",
-   "found": "2026-10-28T06:03:58Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701416378305301768.txt"
-  },
-  {
    "id": "7701760472923507988",
    "channel": "naftalibennett_official",
    "name": "naftalibennett_official",
@@ -4612,10 +4497,118 @@
    "found": "2026-12-07T17:19:50Z",
    "status": "no-claims",
    "transcript": "data/transcripts/tt-7716512918296120597.txt"
+  },
+  {
+   "id": "7716872387320368405",
+   "channel": "naftalibennett_official",
+   "name": "naftalibennett_official",
+   "url": "https://www.tiktok.com/@naftalibennett_official/video/7716872387320368405",
+   "caption": "אחיי ואחיותיי, לא להישבר.  גם אם ייקח עוד זמן,  ברית המשרתים תנצח🇮🇱 #...",
+   "posted": "1796724373",
+   "found": "2026-12-08T16:55:49Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716872387320368405.txt"
+  },
+  {
+   "id": "7716975597552962823",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716975597552962823",
+   "caption": "טרגדיה בבאר שבע: אדם אותר ללא רוח חיים ברחוב הקנאים בעיר – ועל פי החש...",
+   "posted": "1796748406",
+   "found": "2026-12-08T16:56:02Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7716964678164958482",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716964678164958482",
+   "caption": "מכתב מרגש מאחורי הקלעים של הסערה הפוליטית: אבי מרציאנו, אביה של התצפי...",
+   "posted": "1796745878",
+   "found": "2026-12-08T16:56:09Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7716895054878543125",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7716895054878543125",
+   "caption": "עיריית פ”ת הודיעה למליסרון, בעלת קניוני עופר, שלא תבצע אכיפה באזור הע...",
+   "posted": "1796729648",
+   "found": "2026-12-08T16:56:24Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716895054878543125.txt"
+  },
+  {
+   "id": "7716976194310229268",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7716976194310229268",
+   "caption": "תוציאו את כיפת הצ׳יבורשקה שלכם מהמגירה כי יש לנו חדשות משמחות 👆 @noya...",
+   "posted": "1796748541",
+   "found": "2026-12-08T16:57:06Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716976194310229268.txt"
+  },
+  {
+   "id": "7716887281692380437",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7716887281692380437",
+   "caption": "4 דברים שחשבתם על מחלות מין והם ממש לא נכונים 👆 #מתחתלרדאר #מחלותמין ",
+   "posted": "1796727840",
+   "found": "2026-12-08T16:57:48Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716887281692380437.txt"
+  },
+  {
+   "id": "7716969232277196033",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7716969232277196033",
+   "caption": "דווקא עכשיו תתפקדו לליכוד! השאירו פרטים בקישור בלינק בביו 🙏",
+   "posted": "1796746924",
+   "found": "2026-12-08T16:58:05Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716969232277196033.txt"
+  },
+  {
+   "id": "7716918502677826824",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7716918502677826824",
+   "caption": "דווקא עכשיו. להתפקד לליכוד- כנסו לקישור בביו והשאירו פרטים 🙏",
+   "posted": "1796735108",
+   "found": "2026-12-08T16:58:22Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716918502677826824.txt"
+  },
+  {
+   "id": "7716901891946482951",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7716901891946482951",
+   "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 🙏💙",
+   "posted": "1796731244",
+   "found": "2026-12-08T16:58:45Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716901891946482951.txt"
+  },
+  {
+   "id": "7716878648443227399",
+   "channel": "yinonmagal",
+   "name": "yinonmagal",
+   "url": "https://www.tiktok.com/@yinonmagal/video/7716878648443227399",
+   "caption": "אחי החרדים. הגוש האמוני הוא מעל הפוליטיקה. נעבור גם את זה.",
+   "posted": "1796725834",
+   "found": "2026-12-08T17:01:49Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7716878648443227399.txt"
   }
  ],
  "health": {
-  "at": "2026-12-07T17:20:38Z",
+  "at": "2026-12-08T17:02:07Z",
   "channelsOk": 22,
   "channelsFail": 1,
   "transcribed": 10
