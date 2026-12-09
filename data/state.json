@@ -966,7 +966,7 @@
   "2ba33195027f"
  ],
  "pending": [],
- "lastRun": "2026-12-09T18:36:06.684Z",
+ "lastRun": "2026-12-09T18:47:47.585Z",
  "ownerKeySet": true,
  "ntfyTokenSet": true,
  "testPush": {
@@ -997,7 +997,7 @@
    },
    "at": "2026-12-09T18:36:06.684Z"
   },
-  "lastNewItemAt": "2026-12-09T18:36:06.684Z",
+  "lastNewItemAt": "2026-12-09T18:47:47.585Z",
   "lastPushOkAt": "2026-12-09T18:36:06.684Z",
   "googleOkAt": "2026-12-08T07:59:32.547Z"
  },
