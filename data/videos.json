@@ -1,123 +1,6 @@
 {
  "items": [
   {
-   "id": "7701760472923507988",
-   "channel": "naftalibennett_official",
-   "name": "naftalibennett_official",
-   "url": "https://www.tiktok.com/@naftalibennett_official/video/7701760472923507988",
-   "caption": "אחיי ואחיותיי, תרימו את הראש.  יש לנו רק בית אחד, ואנחנו כאן כדי להיש...",
-   "posted": "1793205853",
-   "found": "2026-10-29T06:01:54Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701760472923507988.txt"
-  },
-  {
-   "id": "7701728287092985106",
-   "channel": "roee.lotem",
-   "name": "roee.lotem",
-   "url": "https://www.tiktok.com/@roee.lotem/video/7701728287092985106",
-   "caption": "מה הבעיות האמיתיות שלנו",
-   "posted": "1793198362",
-   "found": "2026-10-29T06:02:35Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701728287092985106.txt",
-   "insightIds": [
-    "ins-2026-10-29-qtr1"
-   ]
-  },
-  {
-   "id": "7701762878436560180",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701762878436560180",
-   "caption": "🗳️ מקום ראשון מהסוף: מי קיבל הכי מעט קולות בבחירות 2026? בזמן שכל העי...",
-   "posted": "1793206412",
-   "found": "2026-10-29T06:02:55Z",
-   "status": "no-speech"
-  },
-  {
-   "id": "7701732301620694278",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701732301620694278",
-   "caption": "אבי שושן מ״הישרדות״ חוזר לפיטוריו מתפקיד דובר איכילוב בעקבות מסיבת הע...",
-   "posted": "1793199293",
-   "found": "2026-10-29T06:03:18Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701732301620694278.txt"
-  },
-  {
-   "id": "7701684589567249684",
-   "channel": "100shetah",
-   "name": "100shetah",
-   "url": "https://www.tiktok.com/@100shetah/video/7701684589567249684",
-   "caption": "בצל תוצאות הבחירות המסתמנות בישראל והיעדר הכרעה ברורה בין הגושים, נשי...",
-   "posted": "1793188186",
-   "found": "2026-10-29T06:03:26Z",
-   "status": "no-speech"
-  },
-  {
-   "id": "7701746980338306325",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7701746980338306325",
-   "caption": "מה המשמעות של תוצאות הבחירות? 👆",
-   "posted": "1793202710",
-   "found": "2026-10-29T06:04:17Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701746980338306325.txt",
-   "insightIds": [
-    "ins-2026-10-29-lrd1"
-   ]
-  },
-  {
-   "id": "7701360354164509959",
-   "channel": "m_laradar",
-   "name": "m_laradar",
-   "url": "https://www.tiktok.com/@m_laradar/video/7701360354164509959",
-   "caption": "הפעם נבחר להיות מאוחדים❤️",
-   "posted": "1793112694",
-   "found": "2026-10-29T06:04:34Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701360354164509959.txt"
-  },
-  {
-   "id": "7701758419555929351",
-   "channel": "hadarmuchtar",
-   "name": "hadarmuchtar",
-   "url": "https://www.tiktok.com/@hadarmuchtar/video/7701758419555929351",
-   "caption": "עליהם אתם בונים? שתפו!!!",
-   "posted": "1793205383",
-   "found": "2026-10-29T06:04:58Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701758419555929351.txt"
-  },
-  {
-   "id": "7701740713402223890",
-   "channel": "hadarmuchtar",
-   "name": "hadarmuchtar",
-   "url": "https://www.tiktok.com/@hadarmuchtar/video/7701740713402223890",
-   "caption": "מסכם את כל הסיפור. שתפו",
-   "posted": "1793201256",
-   "found": "2026-10-29T06:05:11Z",
-   "status": "no-claims",
-   "transcript": "data/transcripts/tt-7701740713402223890.txt"
-  },
-  {
-   "id": "7701678910353853704",
-   "channel": "hadarmuchtar",
-   "name": "hadarmuchtar",
-   "url": "https://www.tiktok.com/@hadarmuchtar/video/7701678910353853704",
-   "caption": "תודה לכם ❤️",
-   "posted": "1793186864",
-   "found": "2026-10-29T06:05:34Z",
-   "status": "checked",
-   "transcript": "data/transcripts/tt-7701678910353853704.txt",
-   "insightIds": [
-    "ins-2026-10-29-mxt1"
-   ]
-  },
-  {
    "id": "7702131415953050932",
    "channel": "ask__dani",
    "name": "ask__dani",
@@ -4617,10 +4500,117 @@
    "insightIds": [
     "ins-2026-12-09-ym61"
    ]
+  },
+  {
+   "id": "7717283463044369672",
+   "channel": "ask__dani",
+   "name": "ask__dani",
+   "url": "https://www.tiktok.com/@ask__dani/video/7717283463044369672",
+   "caption": "המוח שלכם עצלן? #לומדים_עם_טיקטוק ",
+   "posted": "1796820084",
+   "found": "2026-12-09T19:07:49Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717283463044369672.txt"
+  },
+  {
+   "id": "7717032705954811154",
+   "channel": "ask__dani",
+   "name": "ask__dani",
+   "url": "https://www.tiktok.com/@ask__dani/video/7717032705954811154",
+   "caption": "כל מה שקרה מאז קבלת המנדט ולא העזתם לשאול #בחירות #פוליטיקה #עושיםסדר ",
+   "posted": "1796761710",
+   "found": "2026-12-09T19:09:15Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717032705954811154.txt"
+  },
+  {
+   "id": "7717352618166652181",
+   "channel": "guyzo",
+   "name": "guyzo",
+   "url": "https://www.tiktok.com/@guyzo/video/7717352618166652181",
+   "caption": "איציק בונצל מהליכוד לא זוכר ממתי בני משפחה של פוליטיקאים מתראיינים בש...",
+   "posted": "1796836184",
+   "found": "2026-12-09T19:10:14Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717352618166652181.txt"
+  },
+  {
+   "id": "7717380726311734536",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7717380726311734536",
+   "caption": "מחקירת אירועי ה-7 באוקטובר, דרך הגדלת ימי החופשה והטבות למשרתים ועד ל...",
+   "posted": "1796842733",
+   "found": "2026-12-09T19:10:26Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7717365430431616274",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7717365430431616274",
+   "caption": "מהלך משמעותי בממשלה החדשה: חיסכון של כ-500 מיליון ש״ח בהחלטה לסגור שי...",
+   "posted": "1796839169",
+   "found": "2026-12-09T19:10:35Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7717340556908678418",
+   "channel": "100shetah",
+   "name": "100shetah",
+   "url": "https://www.tiktok.com/@100shetah/video/7717340556908678418",
+   "caption": "תירוץ של מיליון אירו: מבקר בגלריה הלאומית לאמנות בבולוניה שבאיטליה שר...",
+   "posted": "1796833379",
+   "found": "2026-12-09T19:10:52Z",
+   "status": "no-speech"
+  },
+  {
+   "id": "7717348115426299157",
+   "channel": "m_laradar",
+   "name": "m_laradar",
+   "url": "https://www.tiktok.com/@m_laradar/video/7717348115426299157",
+   "caption": "5 דברים שאיזנקוט הבטיח לנו בבחירות - ומה שיקרה בפועל 👆 #מתחתלרדאר #ממ...",
+   "posted": "1796835136",
+   "found": "2026-12-09T19:11:37Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717348115426299157.txt"
+  },
+  {
+   "id": "7717360958934371592",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7717360958934371592",
+   "caption": "להתפקד לליכוד - כנסו ללינק בביו והשאירו פרטים 🙏",
+   "posted": "1796838126",
+   "found": "2026-12-09T19:12:09Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717360958934371592.txt"
+  },
+  {
+   "id": "7717359367778995464",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7717359367778995464",
+   "caption": "להתפקד לליכוד - כנסו ללינק בביו והשאירו פרטים 🙏",
+   "posted": "1796837758",
+   "found": "2026-12-09T19:12:38Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717359367778995464.txt"
+  },
+  {
+   "id": "7717355900151057682",
+   "channel": "hadarmuchtar",
+   "name": "hadarmuchtar",
+   "url": "https://www.tiktok.com/@hadarmuchtar/video/7717355900151057682",
+   "caption": "זה הזמן להתפקד לליכוד השאירו פרטים בקישור בביו 🙏",
+   "posted": "1796836948",
+   "found": "2026-12-09T19:13:08Z",
+   "status": "new",
+   "transcript": "data/transcripts/tt-7717355900151057682.txt"
   }
  ],
  "health": {
-  "at": "2026-12-08T17:02:07Z",
+  "at": "2026-12-09T19:13:32Z",
   "channelsOk": 22,
   "channelsFail": 1,
   "transcribed": 10
