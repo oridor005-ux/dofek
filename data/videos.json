@@ -4506,7 +4506,7 @@
    "caption": "אחיי ואחיותיי, לא להישבר.  גם אם ייקח עוד זמן,  ברית המשרתים תנצח🇮🇱 #...",
    "posted": "1796724373",
    "found": "2026-12-08T16:55:49Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716872387320368405.txt"
   },
   {
@@ -4537,7 +4537,7 @@
    "caption": "עיריית פ”ת הודיעה למליסרון, בעלת קניוני עופר, שלא תבצע אכיפה באזור הע...",
    "posted": "1796729648",
    "found": "2026-12-08T16:56:24Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716895054878543125.txt"
   },
   {
@@ -4548,8 +4548,11 @@
    "caption": "תוציאו את כיפת הצ׳יבורשקה שלכם מהמגירה כי יש לנו חדשות משמחות 👆 @noya...",
    "posted": "1796748541",
    "found": "2026-12-08T16:57:06Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716976194310229268.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716976194310229268.txt",
+   "insightIds": [
+    "ins-2026-12-09-chb1"
+   ]
   },
   {
    "id": "7716887281692380437",
@@ -4559,8 +4562,11 @@
    "caption": "4 דברים שחשבתם על מחלות מין והם ממש לא נכונים 👆 #מתחתלרדאר #מחלותמין ",
    "posted": "1796727840",
    "found": "2026-12-08T16:57:48Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716887281692380437.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716887281692380437.txt",
+   "insightIds": [
+    "ins-2026-12-09-std4"
+   ]
   },
   {
    "id": "7716969232277196033",
@@ -4570,7 +4576,7 @@
    "caption": "דווקא עכשיו תתפקדו לליכוד! השאירו פרטים בקישור בלינק בביו 🙏",
    "posted": "1796746924",
    "found": "2026-12-08T16:58:05Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716969232277196033.txt"
   },
   {
@@ -4581,7 +4587,7 @@
    "caption": "דווקא עכשיו. להתפקד לליכוד- כנסו לקישור בביו והשאירו פרטים 🙏",
    "posted": "1796735108",
    "found": "2026-12-08T16:58:22Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7716918502677826824.txt"
   },
   {
@@ -4592,8 +4598,11 @@
    "caption": "להתפקדות לליכוד כנסו לקישור בביו והשאירו פרטים 🙏💙",
    "posted": "1796731244",
    "found": "2026-12-08T16:58:45Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716901891946482951.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716901891946482951.txt",
+   "insightIds": [
+    "ins-2026-12-09-gz05"
+   ]
   },
   {
    "id": "7716878648443227399",
@@ -4603,8 +4612,11 @@
    "caption": "אחי החרדים. הגוש האמוני הוא מעל הפוליטיקה. נעבור גם את זה.",
    "posted": "1796725834",
    "found": "2026-12-08T17:01:49Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7716878648443227399.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7716878648443227399.txt",
+   "insightIds": [
+    "ins-2026-12-09-ym61"
+   ]
   }
  ],
  "health": {
