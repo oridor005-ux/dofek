@@ -4509,7 +4509,7 @@
    "caption": "המוח שלכם עצלן? #לומדים_עם_טיקטוק ",
    "posted": "1796820084",
    "found": "2026-12-09T19:07:49Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7717283463044369672.txt"
   },
   {
@@ -4520,8 +4520,11 @@
    "caption": "כל מה שקרה מאז קבלת המנדט ולא העזתם לשאול #בחירות #פוליטיקה #עושיםסדר ",
    "posted": "1796761710",
    "found": "2026-12-09T19:09:15Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7717032705954811154.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7717032705954811154.txt",
+   "insightIds": [
+    "ins-2026-12-10-b145"
+   ]
   },
   {
    "id": "7717352618166652181",
@@ -4531,7 +4534,7 @@
    "caption": "איציק בונצל מהליכוד לא זוכר ממתי בני משפחה של פוליטיקאים מתראיינים בש...",
    "posted": "1796836184",
    "found": "2026-12-09T19:10:14Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7717352618166652181.txt"
   },
   {
@@ -4572,8 +4575,11 @@
    "caption": "5 דברים שאיזנקוט הבטיח לנו בבחירות - ומה שיקרה בפועל 👆 #מתחתלרדאר #ממ...",
    "posted": "1796835136",
    "found": "2026-12-09T19:11:37Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7717348115426299157.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7717348115426299157.txt",
+   "insightIds": [
+    "ins-2026-12-10-c7in"
+   ]
   },
   {
    "id": "7717360958934371592",
@@ -4583,7 +4589,7 @@
    "caption": "להתפקד לליכוד - כנסו ללינק בביו והשאירו פרטים 🙏",
    "posted": "1796838126",
    "found": "2026-12-09T19:12:09Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7717360958934371592.txt"
   },
   {
@@ -4594,7 +4600,7 @@
    "caption": "להתפקד לליכוד - כנסו ללינק בביו והשאירו פרטים 🙏",
    "posted": "1796837758",
    "found": "2026-12-09T19:12:38Z",
-   "status": "new",
+   "status": "no-claims",
    "transcript": "data/transcripts/tt-7717359367778995464.txt"
   },
   {
@@ -4605,8 +4611,11 @@
    "caption": "זה הזמן להתפקד לליכוד השאירו פרטים בקישור בביו 🙏",
    "posted": "1796836948",
    "found": "2026-12-09T19:13:08Z",
-   "status": "new",
-   "transcript": "data/transcripts/tt-7717355900151057682.txt"
+   "status": "checked",
+   "transcript": "data/transcripts/tt-7717355900151057682.txt",
+   "insightIds": [
+    "ins-2026-12-10-a40p"
+   ]
   }
  ],
  "health": {
